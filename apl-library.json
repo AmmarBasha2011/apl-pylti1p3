@@ -1,0 +1,20 @@
+{
+  "name": "pylti1p3",
+  "package": "PyLTI1p3",
+  "version": "1.0.0",
+  "title": "مكتبة pylti1p3 — مكتبة pylti1p3 للغة APL للغة APL",
+  "description": "مكتبة pylti1p3 للغة APL. كلمات عربية للغة APL تلف حزمة pylti1p3.",
+  "entry": "pylti1p3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyLTI1p3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pylti1p3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pylti1p3"
+}
