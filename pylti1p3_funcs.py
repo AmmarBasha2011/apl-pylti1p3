@@ -200,7 +200,6 @@ PYLTI1P3_FUNCS = {
     "بيلتي_1_ب_3_كونتريب_دجانجو_لتي_1_ب_3_تول_إعداد_دجانجو_دب_تول_كونف_جد_ريجيستراتيون_حسب_يسوير": "pylti1p3.contrib.django.lti1p3_tool_config.DjangoDbToolConf.find_registration_by_issuer",
     "بيلتي_1_ب_3_كونتريب_دجانجو_لتي_1_ب_3_تول_إعداد_دجانجو_دب_تول_كونف_جلب_جوكس": "pylti1p3.contrib.django.lti1p3_tool_config.DjangoDbToolConf.get_jwks",
     "بيلتي_1_ب_3_كونتريب_دجانجو_لتي_1_ب_3_تول_إعداد_دجانجو_دب_تول_كونف_جلب_لتي_تول": "pylti1p3.contrib.django.lti1p3_tool_config.DjangoDbToolConf.get_lti_tool",
-    "بيلتي_1_ب_3_كونتريب_دجانجو_لتي_1_ب_3_تول_إعداد_ميجراتيونس_0001_ينيتيال_ميجراتيون": "pylti1p3.contrib.django.lti1p3_tool_config.migrations.0001_initial.Migration",
     "بيلتي_1_ب_3_كونتريب_دجانجو_ميساج_لاونتش_دجانجو_ميساج_لاونتش": "pylti1p3.contrib.django.message_launch.DjangoMessageLaunch",
     "بيلتي_1_ب_3_كونتريب_دجانجو_ويدك_لوجين_دجانجو_OIDC_لوجين": "pylti1p3.contrib.django.oidc_login.DjangoOIDCLogin",
     "بيلتي_1_ب_3_كونتريب_دجانجو_ويدك_لوجين_دجانجو_OIDC_لوجين_جلب_ريديريكت": "pylti1p3.contrib.django.oidc_login.DjangoOIDCLogin.get_redirect",
